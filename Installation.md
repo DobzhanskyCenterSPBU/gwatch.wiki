@@ -9,11 +9,6 @@ sudo apt-get install php7.1-mysql
 
 sudo mkdir /var/www/gwatch
 
-echo $(whoami)
-sudo chown $(whoami):$(whoami) /var/www/gwatch
-
- 
-
 git clone https://github.com/DobzhanskyCenterSPBU/gwatch.git /var/www/gwatch
 
 EXPECTED_SIGNATURE=$(wget -q -O - https://composer.github.io/installer.sig)
