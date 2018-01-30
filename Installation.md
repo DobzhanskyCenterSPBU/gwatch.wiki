@@ -1,4 +1,9 @@
-`#! /bin/bash
+To publish new instance of GWATCH app run the following code from the terminal (depends on target OS):
+
+##Ubuntu
+
+```
+#! /bin/bash
 
 sudo apt-get install git
 sudo apt-get install apache2
@@ -53,4 +58,5 @@ END
 
 
 mysql -uroot -p Module_TEST<data/Module_TEST.sql
-mysql -uroot -p GWATCH<data/GWATCH.sql`
+mysql -uroot -p GWATCH<data/GWATCH.sql
+```
