@@ -1,6 +1,6 @@
 To publish new instance of GWATCH app run the following code from the terminal (depends on target OS):
 
-##Ubuntu
+## Ubuntu
 
 ```
 #! /bin/bash
