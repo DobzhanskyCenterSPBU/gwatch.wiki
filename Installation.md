@@ -1,0 +1,61 @@
+`#! /bin/bash
+
+sudo apt-get install git
+sudo apt-get install apache2
+sudo apt-get install php7.1
+sudo apt-get install php7.1-gd
+sudo apt-get install php7.1-mysql
+
+
+sudo mkdir /var/www/gwatch
+
+echo $(whoami)
+sudo chown $(whoami):$(whoami) /var/www/gwatch
+
+ 
+
+git clone https://github.com/DobzhanskyCenterSPBU/gwatch.git /var/www/gwatch
+
+EXPECTED_SIGNATURE=$(wget -q -O - https://composer.github.io/installer.sig)
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+ACTUAL_SIGNATURE=$(php -r "echo hash_file('SHA384', 'composer-setup.php');")
+
+if [ "$EXPECTED_SIGNATURE" != "$ACTUAL_SIGNATURE" ]
+then
+    >&2 echo 'ERROR: Invalid installer signature'
+    rm composer-setup.php
+    exit 1
+fi
+
+cd /var/www/gwatch
+
+php composer-setup.php --quiet
+
+rm composer-setup.php
+
+php composer.phar update
+
+sudo cp data/gwatch.conf /etc/apache2/sites-available/gwatch.conf
+
+sudo ln -s /etc/apache2/sites-available/gwatch.conf /etc/apache2/sites-enabled/gwatch.conf
+ 
+sudo service apache2 restart
+
+
+
+mysql  --user=root -p  << END
+
+DROP USER gwatch@localhost;
+FLUSH privileges;
+CREATE USER 'gwatch'@'localhost' IDENTIFIED BY  'gwatch';
+CREATE DATABASE IF NOT EXISTS Module_TEST;
+CREATE DATABASE IF NOT EXISTS GWATCH;
+
+GRANT ALL PRIVILEGES ON Module_TEST . * TO  'gwatch'@'localhost';
+GRANT ALL PRIVILEGES ON GWATCH.* TO  'gwatch'@'localhost';
+
+END
+
+
+mysql -uroot -p Module_TEST<data/Module_TEST.sql
+mysql -uroot -p GWATCH<data/GWATCH.sql`
