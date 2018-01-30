@@ -4,7 +4,7 @@
  - ...
 
 ## Gwatch WebApp
- - Installation guide
+ - [[Installation]]
  - Source codes overview
  - ...
 
