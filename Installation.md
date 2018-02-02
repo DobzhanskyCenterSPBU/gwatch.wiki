@@ -1,7 +1,7 @@
 To publish new instance of GWATCH app run the following code from the terminal (depends on target OS):
 
 ## Ubuntu
-
+### Install
 ```
 #! /bin/bash
 
@@ -63,5 +63,26 @@ END
 
 mysql -uroot -p Module_TEST<data/Module_TEST.sql
 mysql -uroot -p GWATCH<data/GWATCH.sql
+
+```
+### Remove
+
+```
+#! /bin/bash
+
+sudo apt-get remove git
+sudo apt-get remove apache2
+sudo apt-get remove mysql*
+sudo apt-get remove php*
+sudo rm -rf /var/www/gwatch
+sudo rm /etc/apache2/sites-available/gwatch.conf
+sudo rm /etc/apache2/sites-enabled/gwatch.conf
+sudo /etc/init.d/apache2 restart
+mysql  --user=root -p  << END
+
+DROP DATABASE Module_TEST;
+DROP DATABASE GWATCH;
+
+END
 
 ```
