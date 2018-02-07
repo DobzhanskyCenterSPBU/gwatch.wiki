@@ -1,23 +1,23 @@
-- **radius_nrow** (int(4) unsigned): the radius of window based on SNP index;
-- **radius_pos** (int(4) unsigned): radius of window based on SNP coordinate;
-- **chr** (int(2) unsigned not null): chromosome index;
-- **nrow** (int(4) unsigned not null): SNP index;
-- **alias** (varchar(31) not null): SNP textual description;
-- **fold** (varchar(31) not null): list of tests participating in the density averaging;
-- **fold_type** (varchar(7) not null): density averaging method;
-- **pos** (int(4) unsigned not null): SNP coordinate;
-- **maf** (double not null): minor allele frequency (MAF) associated to the selected list of tests (cf. **fold**);
-- **gene** (varchar(31) not null): gene textual identifier;
+### Table 'radius_ind':
+
+- **radius_ind** (int(2) unsigned not null): radius index;
+- **radius_type** (varchar(31) not null): type of units on which **radius_val** is based. Can be _'pos'_ or _'nrow'_;
+- **radius_val** (int(4) unsigned): value of the density radius;
+
+### Table 'fold_ind':
+
+- **fold_ind** (int(2) unsigned not null): density averaging (folding) index;
+- **fold_type** (varchar(31) not null): density averaging (folding) method. Can be _'max'_ or _'average'_;
+- **fold_list** (text): list of tests participating in the density averaging;
+
+### Tables 'report_top_hits_density', 'report_top_hits_pval', 'report_top_hits_qas':
+
+- **radius_ind** (int(2) unsigned not null): radius index;
+- **fold_ind** (int(2) unsigned not null): density averaging (folding) index;
+- **v_ind** (int(8) unsigned not null): value index (according to the table 'v_ind');
 - **r_density** (int(4) unsigned not null): rank of the **density**;  
 - **density** (double not null): value of the density;
-- **left_nrow** (int(4) unsigned not null): SNP index of the left edge of the window;
-- **right_nrow** (int(4) unsigned not null): SNP index of the right edge of the window;
-- **left_pos** (int(4) unsigned not null): coordinate of the leftmost edge of the window;
-- **right_pos** (int(4) unsigned not null): coordinate of the rightmost edge of the window;
+- **left_ind** (int(8) unsigned not null): index of the left edge of the window (according to the table 'ind');
+- **right_ind** (int(4) unsigned not null): index of the right edge of the window (according to the table 'ind');
 - **left_count** (int(4) unsigned not null): count of SNP in the leftmost half-window;
-- **right_count** (int(4) unsigned not null): count of SNP in the rightmost half-window;
-- **test** (varchar(31) not null): test textual identifier;
-- **r_nlpv** (int(4) unsigned not null): rank of the **nlpv**;
-- **nlpv** (double not null): negated logarithm (with base 10) of the maximal P-Value of the selected list of tests (cf. **fold**); 
-- **r_qas** (int(4) unsigned not null): rank of the **qas**;
--  **qas** (double not null): values of quantitative association statistics (QAS).
+- **right_count** (int(4) unsigned not null): count of SNP in the rightmost half-window.
