@@ -51,6 +51,9 @@ sudo service apache2 restart
 mysql  --user=root -p  << END
 
 CREATE USER 'gwatch'@'localhost' IDENTIFIED BY  'gwatch';
+
+END
+mysql  --user=root -p  << END
 CREATE DATABASE IF NOT EXISTS Module_TEST;
 CREATE DATABASE IF NOT EXISTS GWATCH;
 
