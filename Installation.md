@@ -8,6 +8,7 @@ To publish new instance of GWATCH app run the following code from the terminal (
 sudo apt-get update
 sudo apt-get install git
 sudo apt-get install apache2
+sudo apt-get install libapache2-mod-php7.0
 sudo apt-get install mysql-server
 sudo apt-get install php7.0
 sudo apt-get install php7.0-gd
