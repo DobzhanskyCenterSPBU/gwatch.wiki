@@ -50,8 +50,6 @@ sudo service apache2 restart
 
 mysql  --user=root -p  << END
 
-DROP USER gwatch@localhost;
-FLUSH privileges;
 CREATE USER 'gwatch'@'localhost' IDENTIFIED BY  'gwatch';
 CREATE DATABASE IF NOT EXISTS Module_TEST;
 CREATE DATABASE IF NOT EXISTS GWATCH;
