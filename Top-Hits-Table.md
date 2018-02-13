@@ -1,70 +1,70 @@
-### TABLE `alias`:
+### Table 'alias':
 
-- ***`ind`*** int(4) unsigned NOT NULL,
-- ***`alias`*** varchar(31) NOT NULL,
+- ***'ind'*** int(4) unsigned NOT NULL,
+- ***'alias'*** varchar(31) NOT NULL,
 
-### TABLE `chr`: 
+### Table 'chr': 
 
-- ***`chr`*** int(2) unsigned NOT NULL,
-- ***`chrname`*** varchar(255) NOT NULL,
+- ***'chr'*** int(2) unsigned NOT NULL,
+- ***'chrname'*** varchar(255) NOT NULL,
  
-### TABLE `chrsupp`: 
+### Table 'chrsupp': 
 
-- ***`chr`*** int(2) unsigned NOT NULL,
-- ***`chroff`*** int(4) unsigned NOT NULL,
-- ***`chrlen`*** int(4) unsigned NOT NULL,
+- ***'chr'*** int(2) unsigned NOT NULL,
+- ***'chroff'*** int(4) unsigned NOT NULL,
+- ***'chrlen'*** int(4) unsigned NOT NULL,
  
-### TABLE `col`: 
+### Table 'col': 
 
-- ***`col`*** int(4) unsigned NOT NULL,
-- ***`test`*** text NOT NULL,
-- ***`islog`*** int(11) NOT NULL,
-- ***`statname`*** int(11) NOT NULL,
-- ***`bg`*** int(11) NOT NULL,
+- ***'col'*** int(4) unsigned NOT NULL,
+- ***'test'*** text NOT NULL,
+- ***'islog'*** int(11) NOT NULL,
+- ***'statname'*** int(11) NOT NULL,
+- ***'bg'*** int(11) NOT NULL,
 
-### TABLE `ind`:  
+### Table 'ind':  
 
-- ***`chr`*** int(2) unsigned NOT NULL,
-- ***`nrow`*** int(4) unsigned NOT NULL,
-- ***`ind`*** int(4) unsigned NOT NULL,
+- ***'chr'*** int(2) unsigned NOT NULL,
+- ***'nrow'*** int(4) unsigned NOT NULL,
+- ***'ind'*** int(4) unsigned NOT NULL,
  
-### TABLE `maf`: 
+### Table 'maf': 
 
-- ***`v_ind`*** int(8) unsigned NOT NULL,
-- ***`maf`*** double NOT NULL,
+- ***'v_ind'*** int(8) unsigned NOT NULL,
+- ***'maf'*** double NOT NULL,
 
-### TABLE `pos`: 
+### Table 'pos': 
 
-- ***`ind`*** int(4) unsigned NOT NULL,
-- ***`pos`*** int(4) unsigned NOT NULL,
+- ***'ind'*** int(4) unsigned NOT NULL,
+- ***'pos'*** int(4) unsigned NOT NULL,
  
-### TABLE `pval`: 
+### Table 'pval': 
 
-- ***`v_ind`*** int(8) unsigned NOT NULL,
-- ***`pval`*** double NOT NULL,
-
-
-TABLE `ratio`:
-
-- ***`v_ind`*** int(8) unsigned NOT NULL,
-- ***`ratio`*** double NOT NULL,
+- ***'v_ind'*** int(8) unsigned NOT NULL,
+- ***'pval'*** double NOT NULL,
 
 
-TABLE `r_pval`: 
+Table 'ratio':
 
-- ***`v_ind`*** int(8) unsigned NOT NULL,
-- ***`r_pval`*** int(8) unsigned NOT NULL,
+- ***'v_ind'*** int(8) unsigned NOT NULL,
+- ***'ratio'*** double NOT NULL,
 
-### TABLE `r_ratio`: 
+
+Table 'r_pval': 
+
+- ***'v_ind'*** int(8) unsigned NOT NULL,
+- ***'r_pval'*** int(8) unsigned NOT NULL,
+
+### Table 'r_ratio': 
  
-- ***`v_ind`*** int(8) unsigned NOT NULL,
-- ***`r_ratio`*** int(8) unsigned NOT NULL,
+- ***'v_ind'*** int(8) unsigned NOT NULL,
+- ***'r_ratio'*** int(8) unsigned NOT NULL,
 
-### TABLE `v_ind`: 
+### Table 'v_ind': 
 
-- ***`ind`*** int(8) unsigned NOT NULL,
-- ***`col`*** int(4) unsigned NOT NULL,
-- ***`v_ind`*** int(8) unsigned NOT NULL,
+- ***'ind'*** int(8) unsigned NOT NULL,
+- ***'col'*** int(4) unsigned NOT NULL,
+- ***'v_ind'*** int(8) unsigned NOT NULL,
  
 ### Table 'radius_ind':
 
@@ -82,10 +82,10 @@ TABLE `r_pval`:
 
 - **radius_ind** (int(2) unsigned not null): radius index;
 - **fold_ind** (int(2) unsigned not null): density averaging (folding) index;
-- **v_ind** (int(8) unsigned not null): value index (according to the table 'v_ind');
+- **v_ind** (int(8) unsigned not null): value index (according to the Table 'v_ind');
 - **r_density** (int(4) unsigned not null): rank of the **density**;  
 - **density** (double not null): value of the density;
-- **left_ind** (int(8) unsigned not null): index of the left edge of the window (according to the table 'ind');
-- **right_ind** (int(4) unsigned not null): index of the right edge of the window (according to the table 'ind');
+- **left_ind** (int(8) unsigned not null): index of the left edge of the window (according to the Table 'ind');
+- **right_ind** (int(4) unsigned not null): index of the right edge of the window (according to the Table 'ind');
 - **left_count** (int(4) unsigned not null): count of SNP in the leftmost half-window;
 - **right_count** (int(4) unsigned not null): count of SNP in the rightmost half-window.
