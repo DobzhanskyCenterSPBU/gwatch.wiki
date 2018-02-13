@@ -1,3 +1,71 @@
+### TABLE `alias`:
+
+- ***`ind`*** int(4) unsigned NOT NULL,
+- ***`alias`*** varchar(31) NOT NULL,
+
+### TABLE `chr`: 
+
+- ***`chr`*** int(2) unsigned NOT NULL,
+- ***`chrname`*** varchar(255) NOT NULL,
+ 
+### TABLE `chrsupp`: 
+
+- ***`chr`*** int(2) unsigned NOT NULL,
+- ***`chroff`*** int(4) unsigned NOT NULL,
+- ***`chrlen`*** int(4) unsigned NOT NULL,
+ 
+### TABLE `col`: 
+
+- ***`col`*** int(4) unsigned NOT NULL,
+- ***`test`*** text NOT NULL,
+- ***`islog`*** int(11) NOT NULL,
+- ***`statname`*** int(11) NOT NULL,
+- ***`bg`*** int(11) NOT NULL,
+
+### TABLE `ind`:  
+
+- ***`chr`*** int(2) unsigned NOT NULL,
+- ***`nrow`*** int(4) unsigned NOT NULL,
+- ***`ind`*** int(4) unsigned NOT NULL,
+ 
+### TABLE `maf`: 
+
+- ***`v_ind`*** int(8) unsigned NOT NULL,
+- ***`maf`*** double NOT NULL,
+
+### TABLE `pos`: 
+
+- ***`ind`*** int(4) unsigned NOT NULL,
+- ***`pos`*** int(4) unsigned NOT NULL,
+ 
+### TABLE `pval`: 
+
+- ***`v_ind`*** int(8) unsigned NOT NULL,
+- ***`pval`*** double NOT NULL,
+
+
+TABLE `ratio`:
+
+- ***`v_ind`*** int(8) unsigned NOT NULL,
+- ***`ratio`*** double NOT NULL,
+
+
+TABLE `r_pval`: 
+
+- ***`v_ind`*** int(8) unsigned NOT NULL,
+- ***`r_pval`*** int(8) unsigned NOT NULL,
+
+### TABLE `r_ratio`: 
+ 
+- ***`v_ind`*** int(8) unsigned NOT NULL,
+- ***`r_ratio`*** int(8) unsigned NOT NULL,
+
+### TABLE `v_ind`: 
+
+- ***`ind`*** int(8) unsigned NOT NULL,
+- ***`col`*** int(4) unsigned NOT NULL,
+- ***`v_ind`*** int(8) unsigned NOT NULL,
+ 
 ### Table 'radius_ind':
 
 - **radius_ind** (int(2) unsigned not null): radius index;
