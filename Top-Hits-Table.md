@@ -1,70 +1,70 @@
 ### Table 'alias':
 
-- ***'ind'*** int(4) unsigned NOT NULL,
-- ***'alias'*** varchar(31) NOT NULL,
+- ***'ind'*** int(4) unsigned NOT NULL, SNP index
+- ***'alias'*** varchar(31) NOT NULL, SNP name
 
 ### Table 'chr': 
 
-- ***'chr'*** int(2) unsigned NOT NULL,
-- ***'chrname'*** varchar(255) NOT NULL,
+- ***'chr'*** int(2) unsigned NOT NULL, chromosome index
+- ***'chrname'*** varchar(255) NOT NULL, chromosome name
  
 ### Table 'chrsupp': 
 
-- ***'chr'*** int(2) unsigned NOT NULL,
-- ***'chroff'*** int(4) unsigned NOT NULL,
-- ***'chrlen'*** int(4) unsigned NOT NULL,
+- ***'chr'*** int(2) unsigned NOT NULL, chromosome index
+- ***'chroff'*** int(4) unsigned NOT NULL, chromosome offset
+- ***'chrlen'*** int(4) unsigned NOT NULL, chromosome length
  
 ### Table 'col': 
 
-- ***'col'*** int(4) unsigned NOT NULL,
-- ***'test'*** text NOT NULL,
-- ***'islog'*** int(11) NOT NULL,
+- ***'col'*** int(4) unsigned NOT NULL, test index
+- ***'test'*** text NOT NULL, test name
+- ***'islog'*** int(11) NOT NULL, 
 - ***'statname'*** int(11) NOT NULL,
 - ***'bg'*** int(11) NOT NULL,
 
 ### Table 'ind':  
 
-- ***'chr'*** int(2) unsigned NOT NULL,
-- ***'nrow'*** int(4) unsigned NOT NULL,
-- ***'ind'*** int(4) unsigned NOT NULL,
+- ***'chr'*** int(2) unsigned NOT NULL, chromosome index
+- ***'nrow'*** int(4) unsigned NOT NULL, SNP position on highway for each chromosome
+- ***'ind'*** int(4) unsigned NOT NULL, SNP index on highway;
  
 ### Table 'maf': 
 
-- ***'v_ind'*** int(8) unsigned NOT NULL,
-- ***'maf'*** double NOT NULL,
+- ***'v_ind'*** int(8) unsigned NOT NULL,  value index (according to the Table 'v_ind');
+- ***'maf'*** double NOT NULL, MAF
 
 ### Table 'pos': 
 
-- ***'ind'*** int(4) unsigned NOT NULL,
+- ***'ind'*** int(4) unsigned NOT NULL, SNP index on highway (according to the Table 'ind');
 - ***'pos'*** int(4) unsigned NOT NULL,
  
 ### Table 'pval': 
 
-- ***'v_ind'*** int(8) unsigned NOT NULL,
+- ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
 - ***'pval'*** double NOT NULL,
 
 
 Table 'ratio':
 
-- ***'v_ind'*** int(8) unsigned NOT NULL,
+- ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
 - ***'ratio'*** double NOT NULL,
 
 
 Table 'r_pval': 
 
-- ***'v_ind'*** int(8) unsigned NOT NULL,
+- ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
 - ***'r_pval'*** int(8) unsigned NOT NULL,
 
 ### Table 'r_ratio': 
  
-- ***'v_ind'*** int(8) unsigned NOT NULL,
+- ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
 - ***'r_ratio'*** int(8) unsigned NOT NULL,
 
 ### Table 'v_ind': 
 
-- ***'ind'*** int(8) unsigned NOT NULL,
-- ***'col'*** int(4) unsigned NOT NULL,
-- ***'v_ind'*** int(8) unsigned NOT NULL,
+- ***'ind'*** int(8) unsigned NOT NULL, SNP index on highway (according to the Table 'ind');
+- ***'col'*** int(4) unsigned NOT NULL, test index
+- ***'v_ind'*** int(8) unsigned NOT NULL, value index;
  
 ### Table 'radius_ind':
 
