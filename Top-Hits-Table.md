@@ -60,34 +60,43 @@ Table 'r_pval':
 - ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
 - ***'r_ratio'*** int(8) unsigned NOT NULL, ranks of QAS
 
+## TopHits reports tables
 [[https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/diagrams/TopHit%20tables%20Diagram.png]]
 
-### Table 'v_ind': 
+### [v_ind]:
 
-- ***'ind'*** int(8) unsigned NOT NULL, SNP index on highway (according to the Table 'ind');
-- ***'col'*** int(4) unsigned NOT NULL, test index
-- ***'v_ind'*** int(8) unsigned NOT NULL, value index;
+|  |  |  |
+|--|--|--|
+| **ind** | int(8) unsigned NOT NULL | SNP index on highway (according to the Table 'ind') |
+| **col** | int(4) unsigned NOT NULL | test index |
+| **v_ind** | int(8) unsigned NOT NULL | value index |
  
-### Table 'radius_ind':
+### [radius_ind]:
 
-- **radius_ind** (int(2) unsigned not null): radius index;
-- **radius_type** (varchar(31) not null): type of units on which **radius_val** is based. Can be _'pos'_ or _'nrow'_;
-- **radius_val** (int(4) unsigned): value of the density radius;
+|  |  |  |
+|--|--|--|
+| **radius_ind** | int(2) unsigned not null | radius index |
+| **radius_type** | varchar(31) not null | type of units on which **radius_val** is based. Can be _'pos'_ or _'nrow'_ |
+| **radius_val** | int(4) unsigned | value of the density radius |
 
-### Table 'fold_ind':
+### [fold_ind]:
 
-- **fold_ind** (int(2) unsigned not null): density averaging (folding) index;
-- **fold_type** (varchar(31) not null): density averaging (folding) method. Can be _'max'_ or _'average'_;
-- **fold_list** (text): list of tests participating in the density averaging;
+|  |  |  |
+|--|--|--|
+| **fold_ind** | int(2) unsigned not null | density averaging (folding) index |
+| **fold_type** | varchar(31) not null | density averaging (folding) method. Can be _'max'_ or _'average'_ |
+| **fold_list** | text | list of tests participating in the density averaging |
 
-### Tables 'report_top_hits_density', 'report_top_hits_pval', 'report_top_hits_qas':
+### [report_top_hits_density], [report_top_hits_pval], [report_top_hits_qas]:
 
-- **radius_ind** (int(2) unsigned not null): radius index;
-- **fold_ind** (int(2) unsigned not null): density averaging (folding) index;
-- **v_ind** (int(8) unsigned not null): value index (according to the Table 'v_ind');
-- **r_density** (int(4) unsigned not null): rank of the **density**;  
-- **density** (double not null): value of the density;
-- **left_ind** (int(8) unsigned not null): index of the left edge of the window (according to the Table 'ind');
-- **right_ind** (int(4) unsigned not null): index of the right edge of the window (according to the Table 'ind');
-- **left_count** (int(4) unsigned not null): count of SNP in the leftmost half-window;
-- **right_count** (int(4) unsigned not null): count of SNP in the rightmost half-window.
+|  |  |  |
+|--|--|--|
+| **radius_ind** | int(2) unsigned not null | radius index |
+| **fold_ind** | int(2) unsigned not null | density averaging (folding) index |
+| **v_ind** | int(8) unsigned not null | value index (according to the Table 'v_ind') |
+| **r_density** | int(4) unsigned not null | rank of the **density** |
+| **density** | double not null | value of the density |
+| **left_ind** | int(8) unsigned not null | index of the left edge of the window (according to the Table 'ind') |
+| **right_ind** | int(4) unsigned not null | index of the right edge of the window (according to the Table 'ind') |
+| **left_cout** | int(4) unsigned not null | count of SNP in the leftmost half-window |
+| **right_count** | int(4) unsigned not null | count of SNP in the rightmost half-window |
