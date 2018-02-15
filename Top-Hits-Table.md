@@ -63,7 +63,7 @@ Table 'r_pval':
 ## TopHits reports tables
 [[https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/diagrams/TopHit%20tables%20Diagram.png]]
 
-### [v_ind]:
+### v_ind:
 
 |  |  |  |
 |--|--|--|
@@ -71,7 +71,7 @@ Table 'r_pval':
 | **col** | int(4) unsigned NOT NULL | test index |
 | **v_ind** | int(8) unsigned NOT NULL | value index |
  
-### [radius_ind]:
+### radius_ind:
 
 |  |  |  |
 |--|--|--|
@@ -79,7 +79,7 @@ Table 'r_pval':
 | **radius_type** | varchar(31) not null | type of units on which **radius_val** is based. Can be _'pos'_ or _'nrow'_ |
 | **radius_val** | int(4) unsigned | value of the density radius |
 
-### [fold_ind]:
+### fold_ind:
 
 |  |  |  |
 |--|--|--|
@@ -87,7 +87,7 @@ Table 'r_pval':
 | **fold_type** | varchar(31) not null | density averaging (folding) method. Can be _'max'_ or _'average'_ |
 | **fold_list** | text | list of tests participating in the density averaging |
 
-### [report_top_hits_density], [report_top_hits_pval], [report_top_hits_qas]:
+### report_top_hits_density, report_top_hits_pval, report_top_hits_qas:
 
 |  |  |  |
 |--|--|--|
