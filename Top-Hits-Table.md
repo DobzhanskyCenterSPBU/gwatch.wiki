@@ -36,29 +36,29 @@
 ### Table 'pos': 
 
 - ***'ind'*** int(4) unsigned NOT NULL, SNP index on highway (according to the Table 'ind');
-- ***'pos'*** int(4) unsigned NOT NULL,
+- ***'pos'*** int(4) unsigned NOT NULL, SNP position on chromosome
  
 ### Table 'pval': 
 
 - ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
-- ***'pval'*** double NOT NULL,
+- ***'pval'*** double NOT NULL, negative log P value
 
 
 Table 'ratio':
 
 - ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
-- ***'ratio'*** double NOT NULL,
+- ***'ratio'*** double NOT NULL, QAS
 
 
 Table 'r_pval': 
 
 - ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
-- ***'r_pval'*** int(8) unsigned NOT NULL,
+- ***'r_pval'*** int(8) unsigned NOT NULL, ranks of negative log P value
 
 ### Table 'r_ratio': 
  
 - ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
-- ***'r_ratio'*** int(8) unsigned NOT NULL,
+- ***'r_ratio'*** int(8) unsigned NOT NULL, ranks of QAS
 
 ### Table 'v_ind': 
 
