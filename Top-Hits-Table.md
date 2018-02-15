@@ -60,6 +60,8 @@ Table 'r_pval':
 - ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
 - ***'r_ratio'*** int(8) unsigned NOT NULL, ranks of QAS
 
+[[https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/diagrams/TopHit%20tables%20Diagram.png]]
+
 ### Table 'v_ind': 
 
 - ***'ind'*** int(8) unsigned NOT NULL, SNP index on highway (according to the Table 'ind');
