@@ -14,6 +14,7 @@
  - ...
 
 ## DB schema
+1. [[General Tables]]
 1. [[Top Hits Table]]
 1. [[Another table]]
 1. Some other tables to describe..
