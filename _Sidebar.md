@@ -17,6 +17,7 @@
 1. [[General Tables]]
 1. [[Top Hits Table]]
 1. [[Another table]]
+1. [[GWATCH database]]
 1. Some other tables to describe..
 
 ## Methods
