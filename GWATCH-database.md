@@ -1,5 +1,4 @@
-### genes
-
+### Table 'genes':
 CREATE TABLE IF NOT EXISTS `genes` (
   `build` int(8) NOT NULL,
   `chr` int(8) NOT NULL,
