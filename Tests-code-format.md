@@ -1,4 +1,4 @@
-Any test in GWATCH has its own ID, which allows to identify the test in a model and collect main features of the test. Code for the test in GWATCH has the following 4-fields structure:
+Any test in GWATCH has its own ID, which allows to identify the test in a module and collect main features of the test. Code for the test in GWATCH has the following 4-fields structure:
 **PROJECT-PHEN/POP-SUB/TEST-COV/GENMOD**
 
 Fields are separated by "/" and allow several parts. Fields 1-3 allow two parts and the last field has only one part. The last parts of the the fields 2-3 are optional, other parts of the code are required. We call a field or its part is "free" if it should be defined by user and is "fixed" if it should be selected from list. It is important to create code correctly for each test, because several parts of the code are related with GWATCH tools. 
