@@ -19,4 +19,11 @@ Example: The GLM test code of the NPC project for Chinese female population with
 4th field – GEN MODEL – is the genetic model used for this test. This is a strictly fixed field with 4 possible values: A (Allelic), CD (CoDominant), D (Dominant) and R (Recessive).
 Example: The full test code for GLM allelic test from the NPC project for Chinese female population with the 1-st and the 2-nd PC as covariates can be written as "NPC-N+E+E-/CHN-F/GLM-PC2/A". 
 
+Other examples:
 
+i) "HARVINC-LOGVL/BOT-COMB/LMM-ID/CD" - Harvard incidence research in AIDS, phenotype is Log viral load, combined Botswana cohort, Linear mixed model with the random effect ID for longitudinal data, Codominant test. 
+Note: For Linear mixed effect model random covariate(s) is required, non random effect is optional
+ii) "HARVINC-CD4/BOT-BHP010/LMM-ID-SEX/D" - Harvard incidence research in AIDS, phenotype is CD4 concentration, baseline Botswana cohort BHP010, Linear mixed model with the random effect ID and the covariate SEX for longitudinal data, Dominant test. 
+iii) "CEA-LogCEA/EUR-SMK/GLMS-AGE-LBMI/R" - Netherland? CEA research, phenotype is LogCEA, cohort of smoker Europeans, the classical linear model (GLM for normal response, link identity), two covariates AGE and LBMI, recessive test. ]
+iv) "HBV-G1/UND/CAT/CD" - HBV research (categorical response 6 levels A-F), G1 grouping (A vs. BCDE), Undefined population, subset S1 (S1="ABCDE", missed, because is is determined by G1 levels and the original dataset was restricted first to G1).
+v) "HBV-CAT6G1/UND-S1/CAT/CD" - HBV research (categorical response 6 levels A-F), G1 grouping (A vs. BCDE), Undefined population, subset S1 (S1="ABCDE" is related to G1, the test was created from whole dataset).       
