@@ -6,6 +6,7 @@ Fields are separated by "/" and allow several parts. Fields 1-3 allow two parts 
 Warning. Incorrect coding of statistical test may lead to incorrect interpretation of GWAS analysis or inaccessibility of some features of GWATCH.
 
 Description of the code fields:
+
 1st field – PROJECT-PHEN – contains information on the project ID and the target of genome wide association study (GWAS), determined by phenotype. The field consists of two parts: i) the free required part "PROJECT" is the project ID, which should be determined by user, ii) the free required part "PHEN" should commonly determine phenotype, but other updated information on the GWAS target is also acceptable. In most cases target of research 
 Example: In the test code of the NPC project on Nasopharyngeal carcinoma "NPC-N+E+E-/POP-SUB/TEST-COV/GENMOD" main target of the GWAS research "NPC" is given in the first part, and the second part "N+E+E-" displays levels of phenotype available. 
 
