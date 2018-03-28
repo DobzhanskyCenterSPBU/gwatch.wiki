@@ -32,6 +32,8 @@ ii) "HARVINC-CD4/BOT-BHP010/LMM-ID-SEX/D" - Harvard incidence research in AIDS, 
 
 iii) "CEA-LogCEA/EUR-SMK/GLMS-AGE-LBMI/R" - Netherland? CEA research, phenotype is LogCEA, cohort of smoker Europeans, the classical linear model (GLM for normal response, link identity), two covariates AGE and LBMI, recessive test.
 
-iv) "HBV-G1/UND/CAT/CD" - HBV research (categorical response 6 levels A-F), G1 grouping (A vs. BCDE), Undefined population, subset S1 (S1="ABCDE", missed, because is is determined by G1 levels and the original dataset was restricted first to G1), Codominant test.
+iv) "CEA-LogCEA/EUR-SMK/GLMS-AGE*LBMI/R" - Netherland? CEA research, phenotype is LogCEA, cohort of smoker Europeans, the classical linear model (GLM for normal response, link identity), two covariates AGE and LBMI with the interaction, recessive test.
 
-v) "HBV-CAT6G1/UND-S1/CAT/CD" - HBV research (categorical response 6 levels A-F), G1 grouping (A vs. BCDE), Undefined population, subset S1 (S1="ABCDE" is related to G1, the test was created from whole dataset), Codominant test.       
+v) "HBV-G1/UND/CAT/CD" - HBV research (categorical response 6 levels A-F), G1 grouping (A vs. BCDE), Undefined population, subset S1 (S1="ABCDE", missed, because is is determined by G1 levels and the original dataset was restricted first to G1), Codominant test.
+
+vi) "HBV-CAT6G1/UND-S1/CAT/CD" - HBV research (categorical response 6 levels A-F), G1 grouping (A vs. BCDE), Undefined population, subset S1 (S1="ABCDE" is related to G1, the test was created from whole dataset), Codominant test.       
