@@ -100,3 +100,5 @@ Table 'r_pval':
 | **right_ind** | int(4) unsigned not null | index of the right edge of the window (according to the Table 'ind') |
 | **left_cout** | int(4) unsigned not null | count of SNP in the leftmost half-window |
 | **right_count** | int(4) unsigned not null | count of SNP in the rightmost half-window |
+| **naive_p** | double | value of the naive p-value |
+| **adj_p** | double | value of the adjusted p-value |
