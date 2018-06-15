@@ -10,7 +10,9 @@
 
 ## RegionsMT
  - Build guide
- - Components
+ - Statistical methods
+   - Multiple tests
+     - [[Classical categorical tests]]
  - ...
 
 ## DB schema
