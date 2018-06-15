@@ -10,6 +10,7 @@
 
 ## RegionsMT
  - Build guide
+ - [[RegionsMT flow]]
  - Statistical methods
    - Multiple tests
      - [[Classical categorical tests]]
