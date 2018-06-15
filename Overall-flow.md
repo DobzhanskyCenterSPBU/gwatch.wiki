@@ -1,0 +1,1 @@
+[[https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/diagrams/Overall_flow.png]]
