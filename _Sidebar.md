@@ -15,7 +15,7 @@
  - Statistical methods
    - Multiple tests
      - [[Classical categorical tests]]
- - ...
+ - Linkage disequilibrium
 
 ## DB schema
 1. [[General Tables]]
