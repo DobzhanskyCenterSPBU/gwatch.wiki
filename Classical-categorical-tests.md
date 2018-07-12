@@ -1,1 +1,0 @@
-[[https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/Categorical.pdf]]
