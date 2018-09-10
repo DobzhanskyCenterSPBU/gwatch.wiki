@@ -29,7 +29,7 @@ i) "HARVINC:LOGVL/BOT:COMB/LMM:ID/CD" - Harvard incidence research in AIDS, phen
 
 Note: For Linear mixed effect model random covariate(s) is required, non random effect is optional.
 
-ii) "HARVINC:CD4/BOT:BHP010/LMM:ID-SEX/D" - Harvard incidence research in AIDS, phenotype is CD4 concentration, baseline Botswana cohort BHP010, Linear mixed model with the random effect ID and the covariate SEX for longitudinal data, Dominant test. 
+ii) "HARVINC:CD4/BOT:BHP010/LMM:ID-SEX/D" - Harvard incidence research in AIDS, phenotype is CD4 concentration, baseline Botswana cohort BHP010, Linear mixed model with the random effect ID and the covariate SEX for longitudinal data, Dominant test. The variable Source has two levels "bhp010" and "bhp011". The identifier BHP010 has attributes VarGroup="Source" and SubF="bhp010". The identifier ID-SEX has attribute Formula="id+sex", where "id" and "sex" are variables in the input file; attribute VarType="("F","F")" and Random="("1","0")". 
 
 iii) "CEA:LogCEA/EUR:SMK/GLMS:AGE+LBMI/R" - Netherland? CEA research, phenotype is LogCEA, cohort of smoker Europeans, the classical linear model (GLM for normal response, link identity), two covariates AGE and LBMI are used additively, Recessive test.
 
