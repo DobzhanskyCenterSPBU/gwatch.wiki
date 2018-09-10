@@ -7,7 +7,7 @@ Warning. Incorrect coding of statistical test may lead to incorrect interpretati
 
 Description of the code fields:
 
-1st field – PROJECT-PHEN – contains information on the project ID and the target of genome wide association study (GWAS), determined by phenotype. The field consists of two parts: i) the free required part "PROJECT" is the project ID, which should be determined by user, ii) the free required part "PHEN" should commonly specify phenotype, but other updated information on the GWAS target is also acceptable. In most cases target of research 
+1st field – PROJECT:PHEN – contains information on the project ID and the target of genome wide association study (GWAS), determined by phenotype. The field consists of two parts: i) the free required part "PROJECT" is the project ID, which should be determined by user, ii) the free required part "PHEN" should commonly specify phenotype, but other updated information on the GWAS target is also acceptable. In most cases target of research 
 
 Example: In the test code of the NPC project on Nasopharyngeal carcinoma "NPC:N+E+E-/POP:SUB/TEST:COV/GENMOD" main target of the GWAS research "NPC" is given in the first part, and the second part "N+E+E-" displays levels of phenotype available. 
 
@@ -30,7 +30,7 @@ Note: For Linear mixed effect model random covariate(s) is required, non random 
 
 ii) "HARVINC:CD4/BOT:BHP010/LMM:ID-SEX/D" - Harvard incidence research in AIDS, phenotype is CD4 concentration, baseline Botswana cohort BHP010, Linear mixed model with the random effect ID and the covariate SEX for longitudinal data, Dominant test. 
 
-iii) "CEA:LogCEA/EUR:SMK/GLMS:AGE-LBMI/R" - Netherland? CEA research, phenotype is LogCEA, cohort of smoker Europeans, the classical linear model (GLM for normal response, link identity), two covariates AGE and LBMI, Recessive test.
+iii) "CEA:LogCEA/EUR:SMK/GLMS:AGE+LBMI/R" - Netherland? CEA research, phenotype is LogCEA, cohort of smoker Europeans, the classical linear model (GLM for normal response, link identity), two covariates AGE and LBMI are used additively, Recessive test.
 
 iv) "CEA:LogCEA/EUR:SMK/GLMS:AGE*LBMI/R" - Netherland? CEA research, phenotype is LogCEA, cohort of smoker Europeans, the classical linear model (GLM for normal response, link identity), two covariates AGE and LBMI with the interaction, Recessive test.
 
