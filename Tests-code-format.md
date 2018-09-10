@@ -25,7 +25,7 @@ Example: The full test code for GLM allelic test from the NPC project for Chines
 
 Other examples:
 
-i) "HARVINC:LOGVL/BOT:COMB/LMM:ID/CD" - Harvard incidence research in AIDS, phenotype is Log viral load, combined Botswana cohort, Linear mixed model with the random effect ID for longitudinal data, Codominant test. The LOGV has attributes 
+i) "HARVINC:LOGVL/BOT:COMB/LMM:ID/CD" - Harvard incidence research in AIDS, phenotype is Log viral load, combined Botswana cohort, Linear mixed model with the random effect ID for longitudinal data, Codominant test. The LOGV has attributes VarName="logvl","VarType="cont" and Class="AIDS". The BOT part may have the attribute Class="Africa" and the "COMB" part has no attributes because of all available individuals are involved. The LMM has an attribute "Type=A" (ANOVA) for the genotype and "ID" has attributes Formula="id", where "id" is the name of variable in the input dataset, VarType="F" and Random="1".    
 
 Note: For Linear mixed effect model random covariate(s) is required, non random effect is optional.
 
