@@ -60,7 +60,7 @@ Table 'r_pval':
 - ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
 - ***'r_ratio'*** int(8) unsigned NOT NULL, ranks of QAS
 
-### v_ind:
+### Table 'v_ind':
 
 |  |  |  |
 |--|--|--|
@@ -68,7 +68,7 @@ Table 'r_pval':
 | **col** | int(4) unsigned NOT NULL | test index |
 | **v_ind** | int(8) unsigned NOT NULL | value index |
  
-### radius_ind:
+### Table 'radius_ind':
 
 |  |  |  |
 |--|--|--|
@@ -76,7 +76,7 @@ Table 'r_pval':
 | **radius_type** | varchar(31) not null | type of units on which **radius_val** is based. Can be _'pos'_ or _'nrow'_ |
 | **radius_val** | int(4) unsigned | value of the density radius |
 
-### fold_ind:
+### Table 'fold_ind':
 
 |  |  |  |
 |--|--|--|
