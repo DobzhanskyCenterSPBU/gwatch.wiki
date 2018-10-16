@@ -1,4 +1,15 @@
-### To compute adjusted P-values the following script should be run:
+Phenotype layout (phenotype.csv) is following:
+
+```csv
+phen_ind,sex,phenotype
+1,F,2
+2,M,2
+3,M,1
+4,M,1
+...
+```
+
+To compute adjusted P-values the following script should be run:
 
 ```Python
 import sys
