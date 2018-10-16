@@ -8,6 +8,9 @@
  - Source codes overview
  - ...
 
+## Data management
+ - [[Data uploading]]
+
 ## RegionsMT
  - Build guide
  - [[Overall flow]]
