@@ -1,3 +1,6 @@
+## TopHits reports tables
+[[https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/diagrams/TopHit%20tables%20Diagram.png]]
+
 ### report_top_hits_density, report_top_hits_pval, report_top_hits_qas:
 
 |  |  |  |
