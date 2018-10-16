@@ -60,9 +60,6 @@ Table 'r_pval':
 - ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
 - ***'r_ratio'*** int(8) unsigned NOT NULL, ranks of QAS
 
-## TopHits reports tables
-[[https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/diagrams/TopHit%20tables%20Diagram.png]]
-
 ### v_ind:
 
 |  |  |  |
