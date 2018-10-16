@@ -65,8 +65,8 @@ import time
 
 mysqlinf = namedtuple("mysqlinf", "host port login password")
 fileinf = namedtuple("fileinf", "chr test row val")
-rdir = "f:/data/npc/tbl/"
-wdir = "f:/data/npc/rep/"
+rdir = "/data/tbl/"
+wdir = "/home/user/rep/"
 inf = mysqlinf(host = "127.0.0.1", port=3306, login = "root", password = "root")
 finf = fileinf(chr=rdir+"chr.csv", test=rdir+"test.csv", row=rdir+"row.csv", val=rdir+"val.csv")
 
