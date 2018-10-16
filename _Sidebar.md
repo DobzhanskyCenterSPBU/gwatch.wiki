@@ -9,7 +9,7 @@
  - ...
 
 ## Data management
- - [[Data uploading]]
+ - [[Data uploading and top hits computation]]
 
 ## RegionsMT
  - Build guide
