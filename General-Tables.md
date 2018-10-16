@@ -43,14 +43,12 @@
 - ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
 - ***'pval'*** double NOT NULL, negative log P value
 
-
-Table 'ratio':
+### Table 'ratio':
 
 - ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
 - ***'ratio'*** double NOT NULL, QAS
 
-
-Table 'r_pval': 
+### Table 'r_pval': 
 
 - ***'v_ind'*** int(8) unsigned NOT NULL, value index (according to the Table 'v_ind');
 - ***'r_pval'*** int(8) unsigned NOT NULL, ranks of negative log P value
