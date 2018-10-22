@@ -26,6 +26,12 @@ def readAdjValue():
 def eraseOut():
     open('out.csv', 'w').close()
 
+def file_len(fname):
+    with open(fname) as f:
+        for i, l in enumerate(f):
+            pass
+    return i + 1
+
 g_pref = "/home/user/tmp/gtype-"
 phenotype = "phenotype.csv"
 from collections import namedtuple
@@ -38,8 +44,7 @@ cur = db.cursor()
 cur.execute('select * from `report_top_hits_density`')
 hits = cur.fetchall()
 
-cur.execute('select count(*) from `phenotypes`')
-cnt = cur.fetchall()[0][0]
+cnt = file_len(phenotype) - 1 
 
 g_list = [];
 
@@ -57,7 +62,7 @@ for h in hits:
         #sys.stdout.write('---\n')
     	gtypes = cur.fetchall()
     	for g in gtypes:
-       	    f.write(str(ind) + ',' + ','.join(g[0]) + '\n')
+       	    f.write(str(ind) + ',' + ','.join(g[1]) + '\n')
             #sys.stdout.write(str(ind) + ',' + '.'.join(g[0]) + '\n')
             ind += 1
     subprocess.call(['./RegionsMT-Release', '-C', phenotype, g_name, 'out.csv'])
