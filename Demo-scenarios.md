@@ -43,6 +43,8 @@ User can check all features available in the old version (search, 2D/3D screensh
 
 Expected time: 
 
+Total expected time for Scenario 1:
+
 **Scenario 2:** Load genotype/phenotype data and tests results into GWATCH create Manhatten plots, top hits and adjusted p-values
 
 _Stage 1(Load Data). _User should pass the authorization and load into database
@@ -70,3 +72,5 @@ _Stage 4(Looking to results, top hits, calculate adjusted p-values)._
 User can check all features available in the old version (search, 2D/3D screenshots, polarization, Trax reports). To display these features we select 5-10 SNPs from the top hits table and display regions around the selected SNP’s.  Before looking these regions user should push a button and start calculations of the adjusted. The top hits table should be modified by adjusted P-values available. At the end of demonstration user stops adjusted P-values calculation. After the end of calculations the top hits table should be sorted (may be filtered to regions, for which the adjusted P-values are calculated) in order of decreasing adjusted P-values by user’s request. 
 
 Expected time: 
+
+Total expected time for Scenario 2:
