@@ -21,12 +21,10 @@ array.only.original.430.covarPC1.recessive.assoc.logistic
 
 Scenario 1: Load genotype/phenotype data into GWATCH create chi-square tests results, Manhatten plots, top hits and adjusted p-values
 
-Stage 1(Load Data). User should pass the authorization and load 3 files 
+Stage 1(Load Data). User should pass the authorization and load into database 3 files 
 array.original.only.nomale.maf0.05.hwe0.0001.geno0.05.bed
 array.original.only.nomale.maf0.05.hwe0.0001.geno0.05.bim
 array.original.only.nomale.maf0.05.hwe0.0001.geno0.05.fam
-
-into database
 
 Expected time: 
 
