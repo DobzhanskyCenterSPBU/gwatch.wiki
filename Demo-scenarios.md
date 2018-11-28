@@ -2,7 +2,7 @@
 
 _Main target:_ Will be added
 
-Selected data for demo scenarios:
+_Selected data for demo scenarios:_
 
 (i). Project description: Botswana microarray HIV prevalence data 
 
