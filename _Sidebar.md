@@ -11,7 +11,7 @@
 ## Data management
  - [[Data uploading and top hits computation]]
  - [[Adjusted P-value computation]]
-
+ - [[Demo scenarios]]
 
 ## RegionsMT
  - Build guide
