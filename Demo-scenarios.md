@@ -3,23 +3,14 @@
 Main target:
 
 Selected data for demo scenarios: 
-
 (i). Project description: Botswana microarray HIV prevalence data 
-
 (ii). Data files should be stored at the users side in the Plink format
-
 (a) Genotype/phenotype files: 
-
 array.original.only.nomale.maf0.05.hwe0.0001.geno0.05.bed(.bim, .fam)
-
 (b) Pre-calculated 4 tests results:
- 
 array.only.original.430.covarPC1.allelic.assoc.logistic
-
 array.only.original.430.covarPC1.codominant.assoc.logistic
-
 array.only.original.430.covarPC1.dominant.assoc.logistic
-
 array.only.original.430.covarPC1.recessive.assoc.logistic
 
 Scenario 1: Load genotype/phenotype data into GWATCH create chi-square tests results, Manhatten plots, top hits and adjusted p-values
