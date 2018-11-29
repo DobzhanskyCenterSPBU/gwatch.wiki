@@ -34,7 +34,7 @@ User should select an option calculate tests and create the objects by filling f
 Expected time:
 
 _Stage 3(Calculation tests)._
-To start calculations user should put the button. Four chi-square multiple tests for codominant, dominant, recessive alternatives and allelic approach will be calculated. The obtained results will be loaded into database and can be displayed on the Highway. 
+To start calculations user should push the button. Four chi-square multiple tests for codominant, dominant, recessive alternatives and allelic approach will be calculated. The obtained results will be loaded into database and can be displayed on the Highway. 
 
 Expected time: 
 
