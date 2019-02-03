@@ -20,6 +20,7 @@
  - Statistical methods
    - Multiple tests
      - [Classical categorical tests](https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/Categorical.pdf)
+     - [Classical linear regression](https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/RegrClassic.pdf)
  - [Linkage disequilibrium](https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/Lde.pdf)
 
 ## DB schema
