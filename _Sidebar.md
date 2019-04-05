@@ -22,6 +22,8 @@
      - [Classical categorical tests](https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/Categorical.pdf)
      - [Classical linear regression](https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/RegrClassic.pdf)
  - [Linkage disequilibrium](https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/Lde.pdf)
+ - [[Pre/Calculated data]]
+ - [[Adj pvalues calculation flow]]
 
 ## DB schema
 1. [[General Tables]]
