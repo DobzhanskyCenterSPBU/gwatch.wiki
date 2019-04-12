@@ -24,6 +24,7 @@
  - [Linkage disequilibrium](https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/Lde.pdf)
  - [[Pre/Calculated data]]
  - [[Adj pvalues calculation flow]]
+ - [[Test computation flow]]
 
 ## DB schema
 1. [[General Tables]]
