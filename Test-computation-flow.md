@@ -49,7 +49,7 @@ The phenotype data is described by the ``sample`` XML block:
 The following attributes are available:
 * ``path`` (string): the system path to the desired file;
 * ``override`` (Boolean): override items with unique key values, use first occurrence otherwise;
-* ``key`` (string): name of the column which contains the text-based index of the sample. Order established by the key is assumed to be concordant with the order of ``genotype`` [entries](https://github.com/DobzhanskyCenterSPBU/gwatch/wiki/Test-computation-flow#Genotype%20data);
+* ``key`` (string): name of the column which contains the text-based index of the sample. Order established by the key is assumed to be concordant with the order of ``genotype`` entries;
 * ``import`` (string): comma separated list of additional columns to be processed and stored as character data. That is where the phenotypes and covariates are generally stored.
 
 ## Test computation
@@ -73,4 +73,4 @@ Available attributes:
 
 Constraints:
 * Lengths of genotype should be equal to the number of samples;
-* Phenotype and covariates references mentioned in the ``model`` and ``type`` clauses should be declared to be imported in the phenotype data [block](https://github.com/DobzhanskyCenterSPBU/gwatch/wiki/Test-computation-flow#Genotype%20data).
+* Phenotype and covariates references mentioned in the ``model`` and ``type`` clauses should be declared to be imported in the phenotype data block.
