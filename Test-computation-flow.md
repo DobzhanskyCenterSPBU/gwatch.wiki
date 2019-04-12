@@ -83,6 +83,6 @@ Available attributes:
 * ``type``(string): comma-separated list of covariates and their types. Available types are ``numeric`` and ``factor``.
 
 Constraints:
-* Chunk with genotype should be imported in the ``snp`` data block;
-* Phenotype and covariates mentioned in the ``model`` and ``type`` clauses should be imported in the ``sample`` data block;
+* Chunk with genotype should be imported by the ``snp`` data block;
+* Phenotype and covariates mentioned in the ``model`` and ``type`` clauses should be imported by the ``sample`` data block;
 * Lengths of genotype from ``snp`` block should be equal to the number of samples from ``sample`` block.
