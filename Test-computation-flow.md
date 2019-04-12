@@ -54,7 +54,7 @@ The following attributes are available:
 
 ## Test computation
 
-### Chi-square 
+### Chi-square test
 
 Chi-square test computation task is described by the ``chisq`` XML block:
 ```xml
@@ -64,8 +64,8 @@ Chi-square test computation task is described by the ``chisq`` XML block:
     </chisq>
 <!-- Outer structure  -->
 ```
-Available attributes:
-* ``alternative`` (string): comma-separated list of alternatives to be computed;
+Available attribute:
+* ``alternative`` (string): comma-separated list of alternatives to be computed.
 
 ### Classical linear regression
 
