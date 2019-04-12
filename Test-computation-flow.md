@@ -3,11 +3,11 @@
 ### General concepts
 
 * The workflow should incorporate all natural possibilities of parallelism;
-* All the data used should be reusable, however it is up to user to decide which data would be reused;
-* The workflow should provide flexibility to specialize the computation order;
+* All the data involved should be reusable, however it is up to user to decide which data would be reused;
+* The workflow should provide basic possibilities to specialize the computation order;
 * Tasks without any side effects (like disk output) should not be evaluated; the sequence of the tasks to be skipped should be resolved recursively;
-* Any of parallel tasks should not include busy waiting or waiting for the huge amount of IO. All IO should be distributed to arbitrary number of threads. Non-distributable IO such as SQL queries should be executed in dedicated threads;
-* The framework should provide any task to interrupt its execution and resume it later via  ``TASK_YIELD`` return status.
+* Any of the parallel tasks should not include busy waiting or waiting for the huge amount of IO. All IO should be distributed to arbitrary number of threads. Non-distributable IO such as SQL queries should be executed in dedicated threads using ``TASK_YIELD`` return status;
+* The framework should allow any task to interrupt its execution and resume it later via  the ``TASK_YIELD`` return status.
 
 ### Concepts of the XML parser
 
