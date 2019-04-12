@@ -13,13 +13,13 @@
 
 * The input data for the main XML parser and external sub-parsers should be represented by the character stream;
 * Parser should possess modular architecture, it should allow the external sub-parsers to be bound to it depending on the context;
-* All string data should be stored in the dedicated string pool;
+* All string data should be stored in the dedicated string pool.
 
 ### Concepts of the CSV table parser
 
 * The CSV standard assumes the using of quotes, which however in our case are not intended to escape the line breaks;
-* Column contents are determined by the column header, therefore, all columns are interchangeable with respect to the column heder;
-* There should be no reserved column names. The interpretation of columns is controlled by XML attributes. 
+* Column contents are determined by the column header, therefore, all columns are interchangeable with respect to the column header;
+* There should be no reserved column names. The interpretation of columns is fully controlled by XML attributes. 
 
 ## Prerequisites for the test computation
 
@@ -34,7 +34,7 @@ The genotype data is described by the ``snp`` XML block:
 The following attributes are available:
 * ``path`` (string): the system path to the desired file;
 * ``override`` (Boolean): override items with unique key values, use first occurrence otherwise;
-* ``key`` (string): name of the column in the desired file which contains the index of the SNP. The ``key`` can be represented by any character data (assumed to be sorted in natural way). Only the order of the ``key`` values is meaningful for the table processing, however actual key values may be used to represent of the coordinate of SNP in BP. The absence of ``key`` implies the sequential order;
+* ``key`` (string): name of the column in the desired file which contains the index of the SNP. The ``key`` can be represented by any character data (which is assumed to be sorted in natural way). Only the order of the ``key`` values is meaningful for the table processing, however actual key values may be used to represent of the coordinate of SNP in BP for example. The absence of ``key`` implies the sequential order;
 * ``genotype`` (string): name of the column which contains text-based representation of the genotype, e. g. "010203111213". The count of characters should be the same for all rows.
 * ``import`` (string): comma separated list of additional columns to be processed and stored as character data.
 
@@ -56,6 +56,17 @@ The following attributes are available:
 
 ### Chi-square 
 
+Chi-square test computation task is described by the ``chisq`` XML block:
+```xml
+<!-- Outer structure with phenotype and genotype description -->
+    <chisq alternative='CD, R, D, A'>
+        <!-- Inner structure -->
+    </chisq>
+<!-- Outer structure  -->
+```
+Available attributes:
+* ``alternative`` (string): comma-separated list of alternatives to be computed;
+
 ### Classical linear regression
 
 Test computation task is described by the ``lm`` XML block:
@@ -72,5 +83,6 @@ Available attributes:
 * ``type``(string): comma-separated list of covariates and their types. Available types are ``numeric`` and ``factor``.
 
 Constraints:
-* Lengths of genotype should be equal to the number of samples;
-* Phenotype and covariates references mentioned in the ``model`` and ``type`` clauses should be declared to be imported in the phenotype data block.
+* Chunk with genotype should be imported in the ``snp`` data block;
+* Phenotype and covariates mentioned in the ``model`` and ``type`` clauses should be imported in the ``sample`` data block;
+* Lengths of genotype from ``snp`` block should be equal to the number of samples from ``sample`` block.
