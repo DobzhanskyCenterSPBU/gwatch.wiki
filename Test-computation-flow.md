@@ -97,17 +97,22 @@ Constraints:
     <snp path='snp-data.csv' override='true' key='' genotype='genotype'>
         <sample path='sample-data.csv' override='true' key='' import='a,b,c,d'>
             <chisq alternative='CD, R, D, A'>
-                <lm model='d ~ a ^ 2 * b + a * c' alternative='CD, R, D, A' type='a:numeric, b:factor, c:factor'>
-                    <write path='result.csv' export=
-                        'snp.key, 
-                        chisq.nlpv.CD, chisq.qas.CD, 
-                        chisq.nlpv.R, chisq.qas.R,
-                        chisq.nlpv.D, chisq.qas.D, 
-                        chisq.nlpv.A, chisq.qas.A,
-                        lm.nlpv.CD, lm.qas.CD, 
-                        lm.nlpv.R, lm.qas.R,
-                        lm.nlpv.D, lm.qas.D, 
-                        lm.nlpv.A, lm.qas.A' / >
+                <lm 
+                    model='d ~ a ^ 2 * b + a * c' 
+                    alternative='CD, R, D, A' 
+                    type='a:numeric, b:factor, c:factor'>
+                    <write 
+                        path='result.csv' 
+                        export=
+                            'snp.key, 
+                            chisq.nlpv.CD, chisq.qas.CD, 
+                            chisq.nlpv.R, chisq.qas.R,
+                            chisq.nlpv.D, chisq.qas.D, 
+                            chisq.nlpv.A, chisq.qas.A,
+                            lm.nlpv.CD, lm.qas.CD, 
+                            lm.nlpv.R, lm.qas.R,
+                            lm.nlpv.D, lm.qas.D, 
+                            lm.nlpv.A, lm.qas.A' / >
                 </lm>
             </chisq>
         </sample>
