@@ -65,7 +65,7 @@ Chi-square test computation task is described by the ``chisq`` XML block:
 <!-- Outer structure  -->
 ```
 Available attribute:
-* ``phenotype`` (string): reference of the imported column containing phenotype;
+* ``phenotype`` (string): reference for the imported column containing phenotype;
 * ``alternative`` (string): comma-separated list of alternatives to be computed.
 
 ### Classical linear regression
@@ -73,13 +73,14 @@ Available attribute:
 Test computation task is described by the ``lm`` XML block:
 ```xml
 <!-- Outer structure with phenotype and genotype description -->
-    <lm model='d ~ a ^ 2 * b + a * c' alternative='CD, R, D, A' type='a:numeric, b:factor, c:factor'>
+    <lm phenotype='d' model='a ^ 2 * b + a * c' alternative='CD, R, D, A' type='a:numeric, b:factor, c:factor'>
         <!-- Inner structure -->
     </lm >
 <!-- Outer structure  -->
 ```
 Available attributes:
-* ``model`` (string): the formulaic description of the matrix of regressors for the baseline model. Left-hand side contains the phenotype reference;
+* ``phenotype`` (string): reference for the imported column containing phenotype;
+* ``model`` (string): the formulaic description of the matrix of regressors for the baseline model. Actual model is the following: ``phenotype`` ~ ``genotype`` + ``model``;
 * ``alternative`` (string): comma-separated list of alternatives to be computed;
 * ``type``(string): comma-separated list of covariates and their types. Available types are ``numeric`` and ``factor``.
 
