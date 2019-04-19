@@ -59,12 +59,13 @@ The following attributes are available:
 Chi-square test computation task is described by the ``chisq`` XML block:
 ```xml
 <!-- Outer structure with phenotype and genotype description -->
-    <chisq alternative='CD, R, D, A'>
+    <chisq phenotype='d' alternative='CD, R, D, A'>
         <!-- Inner structure -->
     </chisq>
 <!-- Outer structure  -->
 ```
 Available attribute:
+* ``phenotype`` (string): reference of the imported column containing phenotype;
 * ``alternative`` (string): comma-separated list of alternatives to be computed.
 
 ### Classical linear regression
@@ -93,10 +94,22 @@ Constraints:
 
 ```xml
 <?xml version='1.0'?>
-<root thread='8' log='log_file.txt'>
-    <snp path='snp-data.csv' override='true' key='' genotype='genotype'>
-        <sample path='sample-data.csv' override='true' key='' import='a,b,c,d'>
-            <chisq alternative='CD, R, D, A'>
+<root 
+    thread='8' 
+    log='log_file.txt'>
+    <snp 
+        path='snp-data.csv' 
+        override='true' 
+        key='' 
+        genotype='genotype'>
+        <sample 
+            path='sample-data.csv' 
+            override='true' 
+            key='' 
+            import='a,b,c,d'>
+            <chisq 
+                phenotype='d'
+                alternative='CD, R, D, A'>
                 <lm 
                     model='d ~ a ^ 2 * b + a * c' 
                     alternative='CD, R, D, A' 
@@ -120,7 +133,13 @@ Constraints:
 </root>
 ```
 
+This code will do the following:
+* read genotypes from the column ``genotype`` of the file ``snp-data.csv``;
+* read phenotype/covariates from the columns ``a``, ``b``, ``c``, ``d`` of the file ``sample-data.csv``;
+* compute chi-square test with column ``d`` as phenotypes;
+* compute linear regression test with column ``d`` as phenotypes and columns ``a``, ``b``, ``c`` as covariates;
+* save results into file ``result.csv``, which will contain the key (from SNP table) and 16 columns with negated decimal logarithm of P-value and QAS for the each test.
+
 Notes:
 * ``snp`` and ``sample`` blocks are mutually independent and will be evaluated in parallel;
-* the same applies to the ``chisq`` and ``lm`` blocks;
-* output file ``result.csv`` will contain the key (from SNP table) and 16 columns with negated decimal logarithm of P-value and QAS for the each test.
+* the same applies to the ``chisq`` and ``lm`` blocks.
