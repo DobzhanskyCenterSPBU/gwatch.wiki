@@ -112,7 +112,8 @@ Constraints:
                 phenotype='d'
                 alternative='CD, R, D, A'>
                 <lm 
-                    model='d ~ a ^ 2 * b + a * c' 
+                    phenotype='d'
+                    model='a ^ 2 * b + a * c' 
                     alternative='CD, R, D, A' 
                     type='a:numeric, b:factor, c:factor'>
                     <write 
