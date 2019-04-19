@@ -138,8 +138,9 @@ This code will do the following:
 * read phenotype/covariates from the columns ``a``, ``b``, ``c``, ``d`` of the file ``sample-data.csv``;
 * compute chi-square test with column ``d`` as phenotypes;
 * compute linear regression test with column ``d`` as phenotypes and columns ``a``, ``b``, ``c`` as covariates;
-* save results into file ``result.csv``, which will contain the key (from SNP table) and 16 columns with negated decimal logarithm of P-value and QAS for the each test.
+* save results into file ``result.csv``, which will contain the key (from ``snp-data.csv`` table) and 16 columns with negated decimal logarithm of P-value and QAS for each test.
 
 Notes:
 * ``snp`` and ``sample`` blocks are mutually independent and will be evaluated in parallel;
-* the same applies to the ``chisq`` and ``lm`` blocks.
+* the same applies to the ``chisq`` and ``lm`` blocks;
+* all declarations of the independent blocks can be rearranged.
