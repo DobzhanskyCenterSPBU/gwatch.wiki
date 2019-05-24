@@ -27,14 +27,13 @@
 
 The genotype data is described by the ``snp`` XML block:
 ```xml
-<snp path='snp-data.csv' override='true' key='' genotype='genotype'>
+<snp path='snp-data.csv' key='' genotype='genotype'>
     <!-- Inner structure -->
 </snp>
 ```
 The following attributes are available:
 * ``path`` (string): the system path to the desired file;
-* ``override`` (Boolean): override items with unique key values, use first occurrence otherwise;
-* ``key`` (string): name of the column in the desired file which contains the index of the SNP. The ``key`` can be represented by any character data (which is assumed to be sorted in natural way). Only the order of the ``key`` values is meaningful for the table processing, however actual key values may be used to represent of the coordinate of SNP in BP for example. The absence of ``key`` implies the sequential order;
+* ``key`` (unsigned integer): name of the column in the desired file which contains indeces of the SNPs. The range of ``key`` values should start from 0 and should contain every value between 0 and its maximum without collisions. The absence of ``key`` implies the sequential order;
 * ``genotype`` (string): name of the column which contains text-based representation of the genotype, e. g. "010203111213". The count of characters should be the same for all rows.
 * ``import`` (string): comma separated list of additional columns to be processed and stored as character data.
 
@@ -42,14 +41,13 @@ The following attributes are available:
 
 The phenotype data is described by the ``sample`` XML block:
 ```xml
-<sample path='sample-data.csv' override='true' key='' import='a,b,c,d'>
+<sample path='sample-data.csv' key='' import='a,b,c,d'>
     <!-- Inner structure -->
 </sample >
 ```
 The following attributes are available:
 * ``path`` (string): the system path to the desired file;
-* ``override`` (Boolean): override items with unique key values, use first occurrence otherwise;
-* ``key`` (string): name of the column which contains the text-based index of the sample. Order established by the key is assumed to be concordant with the order of ``genotype`` entries;
+* ``key`` (unsigned integer): name the column which contains the integer-based index of the sample. The range of ``key`` values should start from 0 and should contain every value between 0 and its maximum without collisions. The absence of ``key`` implies the sequential order. Order established by the key is assumed to be concordant with the order of ``genotype`` entries;
 * ``import`` (string): comma separated list of additional columns to be processed and stored as character data. That is where the phenotypes and covariates are generally stored.
 
 ## Test computation
@@ -73,16 +71,15 @@ Available attribute:
 Test computation task is described by the ``lm`` XML block:
 ```xml
 <!-- Outer structure with phenotype and genotype description -->
-    <lm phenotype='d' model='a ^ 2 * b + a * c' alternative='CD, R, D, A' type='a:numeric, b:factor, c:factor'>
+    <lm phenotype='d' model='numeric(a) ^ 2 * categorical(b) + numeric(a) * categorical(c)' alternative='CD, R, D, A'>
         <!-- Inner structure -->
     </lm >
 <!-- Outer structure  -->
 ```
 Available attributes:
 * ``phenotype`` (string): reference for the imported column containing phenotype;
-* ``model`` (string): the formulaic description of the matrix of regressors for the baseline model. Actual model is the following: ``phenotype`` ~ ``genotype`` + ``model``;
+* ``model`` (string): the formulaic description of the matrix of regressors for the baseline model with description of the covariate types. Available types are ``numeric`` and ``categorical``. Actual model is the following: ``phenotype`` ~ ``genotype`` + ``model``;
 * ``alternative`` (string): comma-separated list of alternatives to be computed;
-* ``type``(string): comma-separated list of covariates and their types. Available types are ``numeric`` and ``factor``.
 
 Constraints:
 * Chunk with genotype should be imported by the ``snp`` data block;
@@ -113,9 +110,8 @@ Constraints:
                 alternative='CD, R, D, A'>
                 <lm 
                     phenotype='d'
-                    model='a ^ 2 * b + a * c' 
-                    alternative='CD, R, D, A' 
-                    type='a:numeric, b:factor, c:factor'>
+                    model='numeric(a) ^ 2 * categorical(b) + numeric(a) * categorical(c)' 
+                    alternative='CD, R, D, A'>
                     <write 
                         path='result.csv' 
                         export=
@@ -139,7 +135,7 @@ This code will do the following:
 * read genotypes from the column ``genotype`` of the file ``snp-data.csv``;
 * read phenotype/covariates from the columns ``a``, ``b``, ``c``, ``d`` of the file ``sample-data.csv``;
 * compute chi-square test with column ``d`` as phenotypes;
-* compute linear regression test with column ``d`` as phenotypes and columns ``a``, ``b``, ``c`` as covariates;
+* compute linear regression test with column ``d`` as phenotypes and columns ``a``, ``b``, ``c`` as covariates. Covariate ``a`` is of numeric type and covariates ``b``, ``c`` are of categorical type;
 * save results into file ``result.csv``, which will contain the key (from ``snp-data.csv`` table) and 16 columns with negated decimal logarithm of P-value and QAS for each test.
 
 Notes:
