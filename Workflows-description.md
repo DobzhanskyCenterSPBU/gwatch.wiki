@@ -1,3 +1,8 @@
+Following combinations of flows are available:
+* _Test computation from scratch_ – after successful execution of this flow user should be able to perform the following sub-tasks:
+  * _Computation of adjusted P-values_ – should be triggered on the user request
+  * _Creation of the top hits table_ – reevaluation of top hits with different count of entries supplied by user and triggered on the user request
+
 ## Test computation from scratch
 
 ### Computation of the multiple tests for the `Module_<Module suffix>`
@@ -41,3 +46,13 @@ _Output:_ newly created tables `Module_<Module suffix>.maf` and `Module_<Module 
 _Execution sample:_ `bash 2c-maf.sh 100 && bash 2d-gen.sh 100`
 
 ## Computation of adjusted P-values
+
+_Command:_ `bash 4a-Preparation.sh <Module suffix> && bash 4b-Split.sh <Module suffix> && bash 4c-Adj-P.sh <Module suffix> && bash 4d-Load.sh <Module suffix>`
+
+_Prerequisites:_ files `phenotype.csv` and `genotype.txt`, table `Module_<Module suffix>.report_top_hits`
+
+_Output:_ newly inserted values `adj_p` into table `Module_<Module suffix>.report_top_hits`
+
+_Execution sample:_ `bash 4a-Preparation.sh 100 && bash 4b-Split.sh 100 && bash 4c-Adj-P.sh 100 && bash 4d-Load.sh 100`
+
+##
