@@ -1,6 +1,6 @@
 Following combinations of flows are available:
 * _[1] Test computation from scratch_ – after successful execution of this flow user should be able to perform the following sub-tasks:
-  * _[1A] Computation of adjusted P-values_ – should be triggered on the user request
+  * _[1A] Computation of adjusted P-values_ – should be triggered on the user request (in future user should be able to select top hits for which adjusted P-values will be computed)
   * _[1.3] Creation of the top hits table_ – reevaluation of top hits with different count of entries supplied by user and triggered on the user request
 * _[2] Creation of the database based on the precomputed P-values_ – after successful execution of this flow user should be able to perform the following sub-tasks:
   * _[2.2] Creation of the top hits table_ – reevaluation of top hits with different count of entries supplied by user and triggered on the user request
