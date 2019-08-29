@@ -2,6 +2,7 @@
  - Deployment Schema
  - gwatch components
  - [[Tests code format]]
+ - [[Workflows description]]
 
 ## Gwatch WebApp
  - [[Installation]]
