@@ -1,6 +1,6 @@
 GWATCH accepts genotype data from user in the variant call format (vcf); clinical data (phenotype) and pre-calculated tests results in the comma separated files (csv) delimited by comma and the decimal separator “.”. Quotation for string variables in all the csv-files is not important. 
 
-###**_Genotype data:_** vcf-format (v4.0, 4.2, 4.3)
+### **_Genotype data:_** vcf-format (v4.0, 4.2, 4.3)
 
 ###  _Clinical data (phenotype, covariates):_ a comma separated text file with the extension ‘csv’, delimited by comma with decimal separator “.” for numeric values 
 
