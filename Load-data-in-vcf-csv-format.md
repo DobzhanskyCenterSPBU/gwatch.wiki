@@ -39,7 +39,7 @@ _Requirements for the full form:_
 
 (v). The set of (“CHR”,”SNP”,”POS”) in the input csv-file(s) of pre-calculated tests result in a full form must be one to one corresponded with the same characteristics in the genotype data vcf-file; for any fixed genetic marked in the case of missed records for some tests the correspondent PV and QAS values are assumed to be missed.
 
-## _Tests characteristics:_ Additional features of tests (if required) can be loaded in a csv-file delimited by comma with the decimal separator “.”. Only one file of such type can be added
+### _Tests characteristics:_ Additional features of tests (if required) can be loaded in a csv-file delimited by comma with the decimal separator “.”. Only one file of such type can be added
 
 _Requirements:_
 
