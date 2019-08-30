@@ -22,7 +22,7 @@ _Requirements for the short form:_
 
 (ii). The test name can be coded in the name of the csv-file, or alternatively it can be given in a separate file (see later). In the first case if one use GWATCH test code format (see Test code format) the name without extension should contains 4 fields separated by “_”. 
 
-`Example: “HIV:INC_BOT-F_CAT_CD.csv” file name will be transformed to the “HIV:INC/BOT-F/CAT/CD” test name.` 
+```Example: “HIV:INC_BOT-F_CAT_CD.csv” file name will be transformed to the “HIV:INC/BOT-F/CAT/CD” test name.```
 
 (iii). Each file has a header and contains two columns “PV” (for the p-value) and “QAS” (for the test statistic)
 
