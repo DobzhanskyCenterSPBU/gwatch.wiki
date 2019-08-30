@@ -2,7 +2,9 @@ GWATCH accepts genotype data from user in the variant call format (vcf); clinica
 
 ### _Gemotype data:_ vcf-format (v4.0, 4.2, 4.3)
 
-###  _Clinical data (phenotype, covariates):_ a comma separated text file with the extension ‘csv’, delimited by comma with decimal separator “.” for numeric values, requirements:
+###  _Clinical data (phenotype, covariates):_ a comma separated text file with the extension ‘csv’, delimited by comma with decimal separator “.” for numeric values 
+
+_Requirements:_
 
 (i). The first line contains the variable names (column’s titles). 
 
@@ -14,7 +16,7 @@ GWATCH accepts genotype data from user in the variant call format (vcf); clinica
 
 ### _Pre-calculated tests results:_ a comma separated text file with the extension ‘csv’ in a short or in a full form 
 
-Requirements for the short form:
+_Requirements for the short form:_
 
 (i). Each file contains results of GWAS for a single multiple test  
 
@@ -25,7 +27,7 @@ Requirements for the short form:
 
 (v). Any values, which cannot be recognized as numeric (including the case of using incorrect decimal separator) will be considered missed
 
-Requirements for the full form:
+_Requirements for the full form:_
 
 (i). Any file can contain results of a single test, a group of tests or all tests; one or more files are acceptable. 
 
@@ -39,7 +41,7 @@ Requirements for the full form:
 
 ## _Tests characteristics:_ Additional features of tests (if required) can be loaded in a csv-file delimited by comma with the decimal separator “.”. Only one file of such type can be added
 
-Requirements:
+_Requirements:_
 
 (i). The first line of the file is a header with the required fields “TEST” (character) and “NAME” (character, preferably in the “Test code format” form)
 
