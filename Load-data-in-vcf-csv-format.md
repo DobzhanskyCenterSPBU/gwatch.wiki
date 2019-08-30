@@ -1,14 +1,14 @@
 GWATCH accepts genotype data from user in the variant call format (vcf); clinical data (phenotype) and pre-calculated tests results in the comma separated files (csv) delimited by comma and the decimal separator “.”. Quotation for string variables in all the csv-files is not important. 
 
-Gemotype data: vcf-format (v4.0, 4.2, 4.3)
+## Gemotype data: vcf-format (v4.0, 4.2, 4.3)
 
-Clinical data (phenotype, covariates): a comma separated text file with the extension ‘csv’, delimited by comma with decimal separator “.” for numeric values, requirements:
+## Clinical data (phenotype, covariates): a comma separated text file with the extension ‘csv’, delimited by comma with decimal separator “.” for numeric values, requirements:
 (i). The first line contains the variable names (column’s titles). 
 (ii). The first column must be sample id (PID); any PID value must be unique; the set of PIDs must be one to one with the set of PIDs in the genotype data (vcf-file).
 (iii). The order of id’s may be different of one used in the genotype data file. 
 (iv). All the columns must have the same length; each line must have exactly the same number of delimiters as the first one.
 
-Pre-calculated tests results: a comma separated text file with the extension ‘csv’ in a short or in a full form
+## Pre-calculated tests results: a comma separated text file with the extension ‘csv’ in a short or in a full form
 Requirements for the short form:
 (i). Each file contains results of GWAS for a single multiple test  
 (ii). The test name can be coded in the name of the csv-file, or alternatively it can be given in a separate file (see later). In the first case if one use GWATCH test code format (see Test code format) the name without extension should contains 4 fields separated by “_” (for example, “HIV:INC_BOT-F_CAT_CD.csv” file name will be transformed to the “HIV:INC/BOT-F/CAT/CD” test name). 
@@ -22,7 +22,7 @@ Requirements for the full form:
 (iv). Any values in the “PV” and “QAS” fields, which cannot be recognized as numeric (including the case of using incorrect decimal separator) will be considered missed.
 (v). The set of (“CHR”,”SNP”,”POS”) in the input csv-file(s) of pre-calculated tests result in a full form must be one to one corresponded with the same characteristics in the genotype data vcf-file; for any fixed genetic marked in the case of missed records for some tests the correspondent PV and QAS values are assumed to be missed.
 
-Tests characteristics: Additional features of tests (if required) can be loaded in a csv-file delimited by comma with the decimal separator “.”. Only one file of such type can be added
+## Tests characteristics: Additional features of tests (if required) can be loaded in a csv-file delimited by comma with the decimal separator “.”. Only one file of such type can be added
 Requirements:
 (i). The first line of the file is a header with the required fields “TEST” (character) and “NAME” (character, preferably in the “Test code format” form)
 (ii). The available fields are “Description” (for the full name of the test, including the aim of testing, population etc.); “StatTest” (for a type of statistical test); “Model” (for statistical data type and model); “QAS name” (for QAS abbreviation); “QAS full name” (for QAS full name). 
