@@ -20,9 +20,12 @@ _Requirements for the short form:_
 
 (i). Each file contains results of GWAS for a single multiple test  
 
-(ii). The test name can be coded in the name of the csv-file, or alternatively it can be given in a separate file (see later). In the first case if one use GWATCH test code format (see Test code format) the name without extension should contains 4 fields separated by “_” (for example, “HIV:INC_BOT-F_CAT_CD.csv” file name will be transformed to the “HIV:INC/BOT-F/CAT/CD” test name). 
+(ii). The test name can be coded in the name of the csv-file, or alternatively it can be given in a separate file (see later). In the first case if one use GWATCH test code format (see Test code format) the name without extension should contains 4 fields separated by “_”. 
+
+```Example: “HIV:INC_BOT-F_CAT_CD.csv” file name will be transformed to the “HIV:INC/BOT-F/CAT/CD” test name.``` 
 
 (iii). Each file has a header and contains two columns “PV” (for the p-value) and “QAS” (for the test statistic)
+
 (iv). The order of rows must be exactly the same as the order of genetic markers in the genotype csv-file. Warning: correct order of rows in the csv-file of tests results in a short form is the responsibility of user.
 
 (v). Any values, which cannot be recognized as numeric (including the case of using incorrect decimal separator) will be considered missed
