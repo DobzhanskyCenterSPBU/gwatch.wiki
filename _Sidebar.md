@@ -11,7 +11,7 @@
 
 ## Data management
  - [[Data uploading and top hits computation]]
- -[[Load data in vcf/csv format]]
+ - [[Load data in vcf/csv format]]
  - [[Adjusted P-value computation]]
  - [[Demo scenarios]]
 
