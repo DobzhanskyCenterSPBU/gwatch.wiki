@@ -3,7 +3,7 @@ GWATCH accepts genotype data from user in the variant call format (vcf); clinica
 ### Gemotype data: vcf-format (v4.0, 4.2, 4.3)
 
 ###  Clinical data (phenotype, covariates): a comma separated text file with the extension ‘csv’, delimited by comma with decimal separator “.” for numeric values, requirements:
-*(i). The first line contains the variable names (column’s titles). 
+ - [](i). The first line contains the variable names (column’s titles). 
 
 (ii). The first column must be sample id (PID); any PID value must be unique; the set of PIDs must be one to one with the set of PIDs in the genotype data (vcf-file).
 
