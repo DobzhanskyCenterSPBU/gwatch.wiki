@@ -6,6 +6,7 @@ Following combinations of flows are available:
   * _[2.2] Creation of the top hits table_ – reevaluation of top hits with different count of entries supplied by user and triggered on the user request
 
 ## [1] Test computation from scratch
+![](https://github.com/DobzhanskyCenterSPBU/gwatch/blob/master/wiki/diagrams/Flow1Process.png)
 
 ### [1.1]  Computation of the multiple tests for the `Module_<Module suffix>`
 
