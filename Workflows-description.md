@@ -10,6 +10,10 @@ Following combinations of flows are available:
 
 ### [1.1]  Computation of the multiple tests for the `Module_<Module suffix>`
 
+Regarding to the structure of the initial data user may proceed with the following alternatives:
+
+#### [1.1A] Combined Chi-Square/Fisher test:
+
 _Command:_ `bash 1a-ChiSq.sh <Module suffix> <Test prefix>` 
 
 _Prerequisites:_ files `phenotype.csv` and `genotype.txt`
@@ -17,6 +21,16 @@ _Prerequisites:_ files `phenotype.csv` and `genotype.txt`
 _Output:_ files `val.csv` and `tests.csv`
 
 _Execution sample:_ `bash 1a-ChiSq.sh 100 HIV/1:2/CAT:COV`
+
+#### [1.1B] Classical linear regression test:
+
+_Command:_ `bash 1b-lm.sh <Module suffix> <Test prefix>` 
+
+_Prerequisites:_ file `<file with covariates>.csv`, where `<file with covariates>` specified via the corresponding MySQL table, and file `genotype.txt`
+
+_Output:_ files `val.csv` and `tests.csv`
+
+_Execution sample:_ `bash 1b-lm.sh 100 HIV/1:2/LM:COV`
 
 ### [1.2] Creation of the database for the `Module_<Module suffix>`
 
