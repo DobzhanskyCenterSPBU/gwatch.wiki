@@ -25,8 +25,8 @@
 - module 			- dataset number
 - col 			- entry id
 - prefix 			- .bed, .bim, .fam common prexix filename
-- typeoftest 		- type of test (CAT, LM, NONE)
-- typeofdata 		- type of data (numeric, ordinal, )
+- typeoftest 		- type of test (CAT, LM, NA)
+- typeofdata 		- type of data (categorical, numeric, ordinal)
 - testnames 		- comma separeted tests names from long format or from form
 - filenames 		- comma separeted file names ( long format or short format )
 - done 			- test complete flag ( 1 - completed )
@@ -37,8 +37,8 @@
 - module 			- dataset number
 - col 			- entry id
 - prefix 			- .vcf & .txt common prefix filename
-- typeoftest 		- type of test (CAT, LM, NONE)
-- typeofdata 		- type of data (numeric, ordinal, )
+- typeoftest 		- type of test (CAT, LM, NA)
+- typeofdata 		- type of data (categorical, numeric, ordinal)
 - testnames 		- comma separated tests names from long format or short format
 - filenames 		- comma separated file names ( long format or short format )
 - done 			- test complete flag ( 1 - completed )
@@ -50,7 +50,7 @@
 - col 			- entry id
 - projectname 	- part of testname on highway ( 5 letters max )	
 - prefix 			- .bed, .bim, .fam common prexix filename
-- typeoftest 		- type of test (CAT, LM, NONE)
+- typeoftest 		- type of test (CAT, LM, NA)
 - phenotypename 	- part of testname on hihgway ( 5 letters max )	
 - typeofdata 		- type of data (numeric, ordinal, )
 - phenotypefile 	- phenotype file name
@@ -70,9 +70,9 @@
 - col 			- entry id
 - projectname 	- part of testname on hihgway ( 5 letters max )	
 - prefix 			- .vcf & .txt common prexix filename
-- typeoftest 		- type of test (CAT, LM, NONE)
+- typeoftest 		- type of test (CAT, LM, NA)
 - phenotypename 	- part of testname on hihgway ( 5 letters max )	
-- typeofdata 		- type of data (numeric, ordinal, )
+- typeofdata 		- type of data (categorical, numeric, ordinal)
 - phenotypefile 	- phenotype file name
 - phenotypefield 	- field in phenotype file
 - population 		- part of testname on hihgway ( 5 letters max )	
