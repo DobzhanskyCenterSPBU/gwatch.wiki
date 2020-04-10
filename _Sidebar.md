@@ -6,7 +6,7 @@
 
 ## Gwatch WebApp
  - [[Installation]]
- - Page layout proposals
+ - [[Page layout proposals]]
  - Source codes overview
  - ...
 
