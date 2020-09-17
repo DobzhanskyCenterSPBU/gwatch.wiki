@@ -4,17 +4,35 @@
 
 ### Targets:
 - [x] allow user to upload his files and observe uploading status;
-- [ ] allow user to delete uploaded files. **Important:** user should have an ability to immediately remove mistakenly uploaded data;
+- [ ] allow user to delete uploaded files. _**Important:** user should have an ability to immediately remove mistakenly uploaded data;_
 - [ ] allow user to return to the upload page and to upload more data;
-- [ ] show all of the uploaded files to user, so that he should not remember which file he uploaded recently. **Do not allow user to upload the same file twice.**
+- [ ] show all of the uploaded files to user, so that he should not remember which file he uploaded recently. _**Do not allow user to upload the same file twice.**_
 
-### Notes:
-Keep in mind that user file names may contain whitespaces and other critical to bash or make characters. Thus, **these names at no means should appear in auto-generated scripts,** unless properly escaped. 
+### Page layout:
+![](https://raw.githubusercontent.com/DobzhanskyCenterSPBU/gwatch/master/wiki/Page01-Upload.png)
 
-## Data import management
+### Caveats:
+Keep in mind that user file names may contain whitespaces and other critical to `bash` or `make` characters. Thus, _**these names at no means should appear in auto-generated scripts,**_ unless properly escaped. The perfect solution would be to rename file with a hash string of the old file name, however this would require additional level of bookkeeping. _We believe that current implementation provides sufficient level of escaping._
+
+## Data classification  page
+
+### Targets:
+- [ ] Perform automatic classification of uploaded data;
+- [ ] Allow user to alter types of uploaded data;
+- [ ] Restrict available computational pipelines by the uploaded data classification;
+
+### Page layout:
+![](https://raw.githubusercontent.com/DobzhanskyCenterSPBU/gwatch/master/wiki/Page02-Classification.png)
+
+### Caveats:
+Classification should be proceeded with external scripts that should carefully inspect uploaded data. 
+
+## Pipeline selection:
 
 ### Targets:
 - [x] allow user to select and configure **one** of the basic computation flows (plink ± long, vcf ± long, long);
+- [ ] filter out computational flows not suitable for uploaded data.
 
 ### Page layout:
 
+Basic panel with radio buttons with available pipelines. This panel may be integrated to the previous page.
